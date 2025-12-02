@@ -1,0 +1,9 @@
+langchain
+openai
+chromadb
+fastapi
+uvicorn[standard]
+pydantic
+requests
+celery
+redis # For Celery/Broker

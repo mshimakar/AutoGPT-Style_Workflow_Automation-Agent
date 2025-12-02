@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Data and Logs
+chroma_data/       # Ignore the persistent vector store data
+data/*.txt         # You might want to ignore generated reports
+data/*.md
+*.log
+
+# Environment
+.env
